@@ -1,0 +1,149 @@
+{
+  "Tent3": {
+    "height": 1784,
+    "pixelRatio": 2,
+    "width": 1826,
+    "x": 0,
+    "y": 0
+  },
+  "broadleaf1_128": {
+    "height": 256,
+    "pixelRatio": 2,
+    "width": 256,
+    "x": 0,
+    "y": 1784
+  },
+  "broadleaf1_16": {
+    "height": 32,
+    "pixelRatio": 2,
+    "width": 32,
+    "x": 1344,
+    "y": 1784
+  },
+  "broadleaf1_32": {
+    "height": 64,
+    "pixelRatio": 2,
+    "width": 64,
+    "x": 1280,
+    "y": 1784
+  },
+  "broadleaf1_64": {
+    "height": 128,
+    "pixelRatio": 2,
+    "width": 128,
+    "x": 1024,
+    "y": 1784
+  },
+  "broadleaf1_8": {
+    "height": 16,
+    "pixelRatio": 2,
+    "width": 16,
+    "x": 1344,
+    "y": 1912
+  },
+  "broadleaf2_128": {
+    "height": 256,
+    "pixelRatio": 2,
+    "width": 256,
+    "x": 256,
+    "y": 1784
+  },
+  "broadleaf2_16": {
+    "height": 32,
+    "pixelRatio": 2,
+    "width": 32,
+    "x": 1344,
+    "y": 1816
+  },
+  "broadleaf2_32": {
+    "height": 64,
+    "pixelRatio": 2,
+    "width": 64,
+    "x": 1280,
+    "y": 1848
+  },
+  "broadleaf2_64": {
+    "height": 128,
+    "pixelRatio": 2,
+    "width": 128,
+    "x": 1024,
+    "y": 1912
+  },
+  "broadleaf2_8": {
+    "height": 16,
+    "pixelRatio": 2,
+    "width": 16,
+    "x": 1344,
+    "y": 1928
+  },
+  "broadleaf3_128": {
+    "height": 256,
+    "pixelRatio": 2,
+    "width": 256,
+    "x": 512,
+    "y": 1784
+  },
+  "broadleaf3_16": {
+    "height": 32,
+    "pixelRatio": 2,
+    "width": 32,
+    "x": 1344,
+    "y": 1848
+  },
+  "broadleaf3_32": {
+    "height": 64,
+    "pixelRatio": 2,
+    "width": 64,
+    "x": 1280,
+    "y": 1912
+  },
+  "broadleaf3_64": {
+    "height": 128,
+    "pixelRatio": 2,
+    "width": 128,
+    "x": 1152,
+    "y": 1784
+  },
+  "broadleaf3_8": {
+    "height": 16,
+    "pixelRatio": 2,
+    "width": 16,
+    "x": 1344,
+    "y": 1944
+  },
+  "broadleaf4_128": {
+    "height": 256,
+    "pixelRatio": 2,
+    "width": 256,
+    "x": 768,
+    "y": 1784
+  },
+  "broadleaf4_16": {
+    "height": 32,
+    "pixelRatio": 2,
+    "width": 32,
+    "x": 1344,
+    "y": 1880
+  },
+  "broadleaf4_32": {
+    "height": 64,
+    "pixelRatio": 2,
+    "width": 64,
+    "x": 1280,
+    "y": 1976
+  },
+  "broadleaf4_64": {
+    "height": 128,
+    "pixelRatio": 2,
+    "width": 128,
+    "x": 1152,
+    "y": 1912
+  },
+  "broadleaf4_8": {
+    "height": 16,
+    "pixelRatio": 2,
+    "width": 16,
+    "x": 1344,
+    "y": 1960
+  }
+}
