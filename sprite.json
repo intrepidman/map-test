@@ -3,196 +3,203 @@
     "height": 128,
     "pixelRatio": 1,
     "width": 128,
-    "x": 0,
+    "x": 1400,
     "y": 0
   },
   "broadleaf1_16": {
     "height": 16,
     "pixelRatio": 1,
     "width": 16,
-    "x": 80,
-    "y": 420
+    "x": 1932,
+    "y": 178
   },
   "broadleaf1_32": {
     "height": 32,
     "pixelRatio": 1,
     "width": 32,
-    "x": 100,
-    "y": 320
+    "x": 1950,
+    "y": 128
   },
   "broadleaf1_64": {
     "height": 64,
     "pixelRatio": 1,
     "width": 64,
-    "x": 0,
-    "y": 436
+    "x": 1580,
+    "y": 128
   },
   "broadleaf1_8": {
     "height": 8,
     "pixelRatio": 1,
     "width": 8,
-    "x": 176,
-    "y": 402
+    "x": 2040,
+    "y": 0
   },
   "broadleaf2_128": {
     "height": 128,
     "pixelRatio": 1,
     "width": 128,
-    "x": 128,
+    "x": 1528,
     "y": 0
   },
   "broadleaf2_16": {
     "height": 16,
     "pixelRatio": 1,
     "width": 16,
-    "x": 96,
-    "y": 420
+    "x": 1982,
+    "y": 160
   },
   "broadleaf2_32": {
     "height": 32,
     "pixelRatio": 1,
     "width": 32,
-    "x": 144,
-    "y": 370
+    "x": 1982,
+    "y": 128
   },
   "broadleaf2_64": {
     "height": 64,
     "pixelRatio": 1,
     "width": 64,
-    "x": 64,
-    "y": 436
+    "x": 1644,
+    "y": 128
   },
   "broadleaf2_8": {
     "height": 8,
     "pixelRatio": 1,
     "width": 8,
-    "x": 184,
-    "y": 402
+    "x": 2040,
+    "y": 8
   },
   "broadleaf3_128": {
     "height": 128,
     "pixelRatio": 1,
     "width": 128,
-    "x": 256,
+    "x": 1656,
     "y": 0
   },
   "broadleaf3_16": {
     "height": 16,
     "pixelRatio": 1,
     "width": 16,
-    "x": 112,
-    "y": 420
+    "x": 1998,
+    "y": 160
   },
   "broadleaf3_32": {
     "height": 32,
     "pixelRatio": 1,
     "width": 32,
-    "x": 176,
-    "y": 370
+    "x": 2014,
+    "y": 128
   },
   "broadleaf3_64": {
     "height": 64,
     "pixelRatio": 1,
     "width": 64,
-    "x": 80,
-    "y": 356
+    "x": 1708,
+    "y": 128
   },
   "broadleaf3_8": {
     "height": 8,
     "pixelRatio": 1,
     "width": 8,
-    "x": 176,
-    "y": 410
+    "x": 2040,
+    "y": 16
   },
   "broadleaf4_128": {
     "height": 128,
     "pixelRatio": 1,
     "width": 128,
-    "x": 384,
+    "x": 1784,
     "y": 0
   },
   "broadleaf4_16": {
     "height": 16,
     "pixelRatio": 1,
     "width": 16,
-    "x": 144,
-    "y": 402
+    "x": 2014,
+    "y": 160
   },
   "broadleaf4_32": {
     "height": 32,
     "pixelRatio": 1,
     "width": 32,
-    "x": 192,
-    "y": 402
+    "x": 1950,
+    "y": 160
   },
   "broadleaf4_64": {
     "height": 64,
     "pixelRatio": 1,
     "width": 64,
-    "x": 128,
-    "y": 420
+    "x": 1772,
+    "y": 128
   },
   "broadleaf4_8": {
     "height": 8,
     "pixelRatio": 1,
     "width": 8,
-    "x": 184,
-    "y": 410
+    "x": 2040,
+    "y": 24
+  },
+  "road_texture": {
+    "height": 980,
+    "pixelRatio": 1,
+    "width": 1400,
+    "x": 0,
+    "y": 0
   },
   "tent3_08": {
     "height": 8,
     "pixelRatio": 1,
     "width": 8,
-    "x": 132,
-    "y": 320
+    "x": 2040,
+    "y": 32
   },
   "tent3_100": {
     "height": 100,
     "pixelRatio": 1,
     "width": 100,
-    "x": 0,
-    "y": 256
+    "x": 1400,
+    "y": 128
   },
   "tent3_128": {
     "height": 128,
     "pixelRatio": 1,
     "width": 128,
-    "x": 0,
-    "y": 128
+    "x": 1912,
+    "y": 0
   },
   "tent3_16": {
     "height": 16,
     "pixelRatio": 1,
     "width": 16,
-    "x": 160,
-    "y": 402
+    "x": 2030,
+    "y": 160
   },
   "tent3_32": {
     "height": 32,
     "pixelRatio": 1,
     "width": 32,
-    "x": 192,
-    "y": 434
+    "x": 1900,
+    "y": 178
   },
   "tent3_50": {
     "height": 50,
     "pixelRatio": 1,
     "width": 50,
-    "x": 144,
-    "y": 320
+    "x": 1900,
+    "y": 128
   },
   "tent3_64": {
     "height": 64,
     "pixelRatio": 1,
     "width": 64,
-    "x": 100,
-    "y": 256
+    "x": 1836,
+    "y": 128
   },
   "tent3_80": {
     "height": 80,
     "pixelRatio": 1,
     "width": 80,
-    "x": 0,
-    "y": 356
+    "x": 1500,
+    "y": 128
   }
 }
